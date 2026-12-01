@@ -51,7 +51,7 @@
       </div>
       <div>
         <dt class="mono">Decision</dt>
-        <dd>Improve the system from how designers actually used it. Start from live projects and the pattern library, then fix components, tokens and guidance where real use shows problems.</dd>
+        <dd>Improve the system from how designers used it. Start from live projects and the pattern library, then fix components, tokens and guidance where real use shows problems.</dd>
       </div>
       <div>
         <dt class="mono">Trade-off</dt>
@@ -85,46 +85,45 @@
       <section class="case-section">
         <h2>The situation</h2>
         <p>I joined an existing design system as its steward, working alongside the design lead. It was a living system, updated all the time. Designers used it across the company's products, for new projects and for redesigns.</p>
-        <p>Several parts needed work when I joined. The token structure was inflexible. Some components were not modular enough, and some were redundant and unused. The system was built for desktop web apps, so it had no mobile patterns at all. The setup also predated newer Figma features like variables and component properties, so it needed updating.</p>
-        <p>Guidance was thin too. Guidelines were vague and inconsistent, and documentation was incomplete. That is the layer that tells another designer what to do with a component. My design lead asked me to investigate the whole documentation layer and rebuild it. That became the core of my work.</p>
+        <p>Several parts needed work when I joined. The token structure was inflexible. Some components weren't modular enough, and some were redundant and unused. The system was built for desktop web apps, so it had no mobile patterns at all. The setup also predated newer Figma features like variables and component properties, so it needed updating.</p>
+        <p>Guidance was thin too. Guidelines were vague and inconsistent, and documentation was incomplete. That's the layer that tells another designer what to do with a component. My design lead asked me to investigate the whole documentation layer and rebuild it. That became the core of my work.</p>
       </section>
 
       <section class="case-section">
         <h2>How I decided what to work on</h2>
         <p>Before writing guidance for a component, or changing one, I went to the pattern library first.</p>
-        <p>The pattern library collected real screenshots and mockups of how components were being used across live projects: how designers were actually building data tables, filters, search, even small components like segmented controls. It showed what people did with the system rather than what the system intended.</p>
-        <p class="callout">Guidance written from theory tells designers what should work. Guidance written from observed usage tells them what to do about the situations they are actually in.</p>
+        <p>The pattern library collected real screenshots and mockups of how components were being used across live projects: how designers were building data tables, filters, search, even small components like segmented controls. It showed what people did with the system rather than what the system intended.</p>
+        <p class="callout">Guidance written from theory tells designers what should work. Guidance written from observed usage tells them what to do about the situations they are in.</p>
         <p>It also surfaces the places where the system was pushing people into workarounds.</p>
       </section>
 
       <section class="case-section">
-        <h2>The hard part was adjudication, not writing</h2>
+        <h2>Making the call</h2>
         <p>For any given component decision I would look at how mature systems handled it: Carbon, Material, Visa's guidelines, Apple's, plus NN/g and similar sources.</p>
-        <p>They disagree. That is the whole problem. Three respected systems will give three defensible answers on when a checkbox beats a toggle, or how a component should behave under constraint, and none of them were built for the enterprise context I was writing for.</p>
-        <p>So the work was not summarising consensus, because there was no consensus. It was gathering the range of approaches, working out which parts were relevant to our products and our users, and then making a call and owning it. Making a clear call meant some designers had to change how they were building. On the harder ones I drew on my design lead's experience, but the structure, the analysis and the decisions were mine.</p>
+        <p>They often disagree. Three respected systems can give three defensible answers on when a checkbox beats a toggle, or how a component should behave under constraint, and none of them were built for the enterprise context I was writing for.</p>
+        <p>So the work was gathering the range of approaches, working out which parts were relevant to our products and our users, and then making a call and owning it. Making a clear call meant some designers had to change how they were building. On the harder ones I drew on my design lead's experience, but the structure, the analysis and the decisions were mine.</p>
 
         <figure>
           <img src="../images/designsystem-checkbox-guideline.jpg" alt="A checkbox guideline: a When to use table pairing situations with examples, and a When not to use table naming a better alternative for each case, including a toggle switch.">
-          <figcaption class="mono">The output of one call: when a checkbox is right, and when something else is the better answer, such as a toggle, a radio group or a multi-select. The decision, made and named.</figcaption>
+          <figcaption class="mono">The output of one call: when a checkbox is right, and when something else is the better answer, such as a toggle, a radio group or a multi-select.</figcaption>
         </figure>
 
         <figure>
           <img src="../images/designsystem-radio-dosdonts.jpg" alt="A radio-button guideline showing Do and Don't examples side by side: do let long labels wrap and top-align, include a None option; don't use default selections to steer choices or a single radio alone.">
-          <figcaption class="mono">Guidance takes a position. Do's and don'ts shown, not just described, so a designer can copy the right pattern rather than interpret a paragraph.</figcaption>
+          <figcaption class="mono">Do's and don'ts shown as examples, so a designer can copy the right pattern instead of interpreting a paragraph.</figcaption>
         </figure>
       </section>
 
       <section class="case-section">
         <h2>Mobile patterns</h2>
-        <p>This was the hardest and most interesting part of the year.</p>
-        <p>Every product in the suite was built web-first for desktop users. There were no mobile patterns because there had been no mobile need, and when it arrived, responsive breakpoints were not going to be enough.</p>
-        <p class="callout">Complex enterprise components do not survive being narrowed. They need to be rethought.</p>
+        <p>Every product in the suite was built web-first for desktop users. There were no mobile patterns because there had been no mobile need, and when it arrived, responsive breakpoints weren't going to be enough.</p>
+        <p class="callout">Responsive breakpoints weren't enough for complex components. They had to be redesigned for small screens.</p>
         <p>The hardest of those was the data table, which nearly every product depended on.</p>
       </section>
 
       <section class="case-section">
         <h2>Data tables on a small screen</h2>
-        <p>A table works because you can compare values across columns. On a phone you cannot show the columns, so the comparison has to happen another way.</p>
+        <p>A table works because you can compare values across columns. On a phone you can't show the columns, so the comparison has to happen another way.</p>
 
         <figure class="figure--constrained">
           <img src="../images/designsystem-mobile-guideline.jpg" alt="Annotated mobile guideline: a data table with the identifier column pinned, a second column that swaps through attributes, and a fixed controls column.">
@@ -138,7 +137,6 @@
           <li><strong>Cell editing takes two taps.</strong> Single tap sets focus and shows the edit indicator. Double tap opens editing. On desktop a single click to edit is fine. On mobile, where a stray tap is easy and the keyboard takes half the screen, committing to edit should require deliberate intent.</li>
           <li><strong>Column management has fallbacks.</strong> The default is drag to reorder. Where drag and drop was not technically feasible, the guidance offers two alternatives: assign a position number per column, or pick position from a dropdown.</li>
         </ul>
-        <p>Handing engineering only the ideal interaction leaves them to invent the fallback themselves, which is how systems drift.</p>
 
         <figure>
           <img src="../images/designsystem-cell-interaction.jpg" alt="A cell-interaction guideline with two phone mockups: single tap highlights a cell and shows the edit indicator; double tap opens editing with the keyboard raised.">
@@ -152,11 +150,11 @@
       <section class="case-section">
         <h2>AI chat as a documented pattern</h2>
         <p>As products began adding conversational features, I documented the layout as a system pattern rather than letting each team improvise.</p>
-        <p>Full page centred, maximum 640px. On mobile, spacing reduced to 16px, full-screen presentation, and the AI name moved into the header so the avatar could be dropped from every message bubble, which buys back meaningful width on a narrow screen.</p>
+        <p>Full page centred, maximum 640px. On mobile, spacing reduced to 16px, full-screen presentation, and the AI name moved into the header so the avatar could be dropped from every message bubble to save width on small screens.</p>
 
         <figure>
           <img src="../images/designsystem-aichat-desktop.jpg" alt="The AI chat layout guideline, full-page: a conversation centred in the page at a maximum width of 640px, with a header, message thread and an input pinned at the bottom.">
-          <figcaption class="mono">Full-page: content centred, capped at 640px, so a conversation does not sprawl across a wide monitor.</figcaption>
+          <figcaption class="mono">Full-page: content centred, capped at 640px, so a conversation doesn't sprawl across a wide monitor.</figcaption>
         </figure>
 
         <figure>
@@ -171,7 +169,7 @@
     <section class="case-close">
       <h2>What I owned</h2>
       <p>I audited the system and live projects to find redundancies and inconsistencies. From there I rebuilt and standardised components using current Figma features, added states and subcomponents, and worked on tokens and variables. Designers got components that were cleaner and more consistent.</p>
-      <p>I improved the documentation and wrote usage guidelines for all components and patterns, so designers had guidance they could actually use. I also introduced the system's first mobile patterns.</p>
+      <p>I improved the documentation and wrote usage guidelines for all components and patterns, so designers had guidance they could use. I also introduced the system's first mobile patterns.</p>
       <p>Day to day, I mentored designers who were new to the system. I was their go-to person for questions and problems.</p>
 
       <blockquote class="quote">

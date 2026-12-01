@@ -71,7 +71,7 @@
       </div>
       <div class="summary__fact">
         <dt class="mono">Context</dt>
-        <dd>Hiring process for a healthcare organisation</dd>
+        <dd>Hiring process for a large US healthcare provider</dd>
       </div>
       <div class="summary__outcome">
         <dt class="mono">Outcome</dt>
@@ -84,14 +84,14 @@
 
       <section class="case-section">
         <h2>The situation</h2>
-        <p>A healthcare organisation told us their hiring process was broken, but they didn't know why. It turned out the process took too long and candidates were dropping out halfway through. There was no research, no documentation, no requirements and no access to the people doing the work, and the deadline was fixed. I was the only designer, and I had never worked in healthcare before.</p>
+        <p>A large US healthcare provider told us their hiring process was broken, but they didn't know why. It turned out the process took too long and candidates were dropping out halfway through. There was no research, no documentation, no requirements and no access to the people doing the work, and the deadline was fixed. I was the only designer, and I had never worked in healthcare before.</p>
       </section>
 
       <section class="case-section">
         <h2>Finding the real problem</h2>
         <p>Since nobody had defined the problem, I spent the first week on research.</p>
         <p>With two business analysts, I looked at it on three levels: how onboarding works in general, how it works in healthcare, and how it worked at this company. I also looked at the organisation itself: what it cared about, which systems it used and which vendors it already worked with.</p>
-        <p>Then we mapped how approvals actually happened. Between sending a job offer and confirming the hire there were 17 steps, and 6 of them needed HR.</p>
+        <p>Then we mapped how approvals happened. Between sending a job offer and confirming the hire there were 17 steps, and 6 of them needed HR.</p>
 
         <figure>
           <img src="../images/healthcare-workflow-map.png" alt="Before and after the redesign. Above, seventeen steps in a single chain with six marked as HR interactions. Below, four steps with one HR interaction, and a loop returning a candidate to the queue.">
@@ -123,7 +123,7 @@
 
       <section class="case-section">
         <h2>Decision 2: A split screen</h2>
-        <p>For an AI project like this, the obvious thing to build is a chat window. I didn't, and the whole product depends on that choice.</p>
+        <p>For an AI project like this, the obvious thing to build is a chat window. I didn't.</p>
         <p>A chat-only tool makes the Generalist ask for everything, even things they could see faster just by looking. That's exactly why the existing tool wasn't being used. A classic list view has the opposite problem: people have to filter twenty candidates themselves every morning, which is the work they wanted to get rid of.</p>
         <p>So I split the screen. The conversation is on the left, the candidates are on the right, and the two stay in sync.</p>
 
@@ -137,7 +137,6 @@
 
         <p class="callout"><strong>If using the AI takes more effort than working without it, people will stop using it. That's a design problem, not a training problem.</strong></p>
 
-        <p>A chat that made people type out what they wanted, when they could just click, would have failed on day one.</p>
         <p>There was a trade-off. Keeping the full candidate card always on screen means admitting the assistant might not be enough by itself. It takes space and gives people two ways to reach the same information. I accepted that because this is a hiring decision with compliance risk, and people shouldn't have to trust a summary they can't check. It also gave me a way to see whether the assistant was doing its job, which I explain in the metrics below.</p>
       </section>
 
@@ -146,7 +145,7 @@
         <p>Chat tools often lose people at the empty text field. They open it, can't think of what to type, and go back to the old way.</p>
         <p>I solved this in three ways:</p>
         <ul>
-          <li><strong>Suggested questions on the first screen.</strong> "Who is 100% ready?", "Who starts sooner?", "Who is most urgent?" These are the three questions Generalists actually open the tool for.</li>
+          <li><strong>Suggested questions on the first screen.</strong> "Who is 100% ready?", "Who starts sooner?", "Who is most urgent?" These are the three questions Generalists open the tool for.</li>
           <li><strong>Every answer suggests a next step.</strong> After listing what's still missing, the assistant asks: "Would you like to see the full checklist or contact their recruiter?" The person doesn't have to figure out what to do next.</li>
           <li><strong>Quick actions above the input</strong> for routine checks: show checks, screening results, start date.</li>
         </ul>
@@ -182,12 +181,12 @@
         <span class="mono metrics__hint"></span>
       </summary>
       <div class="metrics__body prose">
-        <p>With AI features it's tempting to measure how much people use the chat. That wouldn't have told me much. I wanted to know whether people made decisions faster and felt more confident about them.</p>
+        <p>With AI features it's tempting to measure how much people use the chat. I wanted to know whether people made decisions faster and felt more confident about them.</p>
         <ul>
           <li><strong>Time to decision,</strong> from opening a candidate to taking action. This is the main number.</li>
           <li><strong>How often people open the full card before deciding.</strong> This shows trust. If Generalists kept opening it every time, the assistant wasn't giving them enough. The split screen made this visible.</li>
           <li><strong>How often people ask for help.</strong> Every "Request clarification" or "Contact recruiter" points to a specific missing piece of information for a specific candidate, so these buttons also showed where the gaps were.</li>
-          <li><strong>Candidates processed per Generalist per day.</strong> This is the overall goal, because it connects to time to hire, which leadership actually tracks.</li>
+          <li><strong>Candidates processed per Generalist per day.</strong> This is the overall goal, because it connects to time to hire, which leadership tracks.</li>
         </ul>
       </div>
     </details>
@@ -195,7 +194,7 @@
     <!-- 6. Outcome and limits ---------------------------------------------- -->
     <section class="case-close">
       <h2>Outcome</h2>
-      <p>This was real client work on a fixed two-week deadline, and the date couldn't move. The team was picked for it on purpose: it needed people who could work at that pace and handle the pressure. In those two weeks we researched an unfamiliar domain and found the real problem, and I designed and built a working product in the second week.</p>
+      <p>This was client work on a fixed two-week deadline. In those two weeks we researched an unfamiliar domain and found the real problem, and I designed and built a working product in the second week.</p>
       <p>We presented it to stakeholders. They responded well and asked to move on to a next phase.</p>
       <p>A sprint this short didn't include time with real Generalists, so the research was desk research and domain analysis. The next step would have been usability testing with them, starting with how they ask questions in their own words.</p>
 
