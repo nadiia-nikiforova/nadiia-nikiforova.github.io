@@ -306,6 +306,13 @@
     .fa-laptop__lid { border-radius: 12px 12px 4px 4px; }
   }
 
+  /* Walkthrough video links, under the summary. */
+  .fa-video { display: flex; align-items: center; gap: 16px; margin: 16px 0 0; padding: 18px clamp(20px, 3.4vw, 40px); background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-card); font-size: 0.9375rem; line-height: 1.5; color: var(--ink-muted); }
+  .fa-video p { margin: 0; }
+  .fa-video strong { font-family: var(--font-display); font-weight: 600; color: var(--ink); }
+  .fa-video a { color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .fa-video a:hover { text-decoration-thickness: 2px; }
+
 </style>
 </head>
 <body>
@@ -373,7 +380,10 @@
       </div>
     </dl>
 
-    <!-- LOOM: the walkthrough video link goes here, under the summary. -->
+    <!-- Walkthrough video, recorded in 2 parts (Part 2 picks up where Part 1 stops). -->
+    <div class="fa-video">
+      <p><strong>Prefer to listen?</strong> I walk through the page and my decisions in a Loom video, in 2 parts: <a href="https://www.loom.com/share/dc5bcd16160e4890ad4027d809b6921b" target="_blank" rel="noopener">Part 1</a>, <a href="https://www.loom.com/share/64dceb57eb704173b6bbe1c740f79f1f" target="_blank" rel="noopener">Part 2</a>.</p>
+    </div>
 
     <!-- 4. Body ------------------------------------------------------------ -->
     <div class="case-body">
